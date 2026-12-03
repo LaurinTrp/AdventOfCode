@@ -1,16 +1,17 @@
 package Day03;
 
+import java.io.File;
 import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
 
 import Globals.FileReader;
+import Globals.ResourceLoader;
 
-public class Day03_2021 {
+public class Day_03_2021 {
 
 	public static void main(String[] args) {
-		List<String> lines = FileReader.getFileContent(Paths.get("").toAbsolutePath().toString(),
-				"/2021/Day03/input.txt");
+		List<String> lines = ResourceLoader.getContentAsLines("2021", "Day_03" + File.separator + "Input.txt");
 
 		// Part 1
 		int count0, count1;
